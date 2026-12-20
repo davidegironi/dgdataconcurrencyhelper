@@ -4,12 +4,12 @@
     <OutputType>Library</OutputType>
     <RootNamespace>DG.DataConcurrencyHelper.Test</RootNamespace>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <Version>1.2.30203.0</Version>
-    <AssemblyVersion>1.2.30203.0</AssemblyVersion>
-    <FileVersion>1.2.30203.0</FileVersion>
+    <Version>1.2.32420.0</Version>
+    <AssemblyVersion>1.2.32420.0</AssemblyVersion>
+    <FileVersion>1.2.32420.0</FileVersion>
   </PropertyGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net40'">
-    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net40" Version="1.0.3" PrivateAssets="All"/>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net40" Version="1.0.3" PrivateAssets="All" />
   </ItemGroup>
   <ItemGroup>
     <None Update="App.Debug.config">

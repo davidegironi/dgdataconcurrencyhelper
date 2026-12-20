@@ -5,10 +5,10 @@
     <RootNamespace>DG.DataConcurrencyHelper</RootNamespace>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <AssemblyTitle>DGDataConcurrencyHelper</AssemblyTitle>
-    <Version>1.2.30203.0</Version>
-    <AssemblyVersion>1.2.30203.0</AssemblyVersion>
-    <FileVersion>1.2.30203.0</FileVersion>
-    <PackageVersion>1.2.30203.0</PackageVersion>
+    <Version>1.2.32420.0</Version>
+    <AssemblyVersion>1.2.32420.0</AssemblyVersion>
+    <FileVersion>1.2.32420.0</FileVersion>
+    <PackageVersion>1.2.32420.0</PackageVersion>
     <Title>DGDataConcurrencyHelper</Title>
     <Description>Helper library for data concurrency checks on .NET</Description>
     <Product>DGDataConcurrencyHelper</Product>
@@ -26,7 +26,7 @@
     <RepositoryType>git</RepositoryType>
   </PropertyGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net40'">
-    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net40" Version="1.0.3" PrivateAssets="All"/>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net40" Version="1.0.3" PrivateAssets="All" />
   </ItemGroup>
   <ItemGroup>
     <None Include="..\License\LICENSE">
